@@ -199,7 +199,7 @@ services:
         restart: unless-stopped
 
     shelfmark:
-        image: ghcr.io/calibrain/shelfmark:v1.7.0
+        image: ghcr.io/calibrain/shelfmark:v1.8.0
         container_name: shelfmark
         environment:
             - PUID=${PUID}
